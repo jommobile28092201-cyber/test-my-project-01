@@ -3,9 +3,9 @@ const path = require-("path");
 const app= express();
 
 app.use(express.json());
-
-app.gpt("/studen",(req,res)=>{
-  res.json`([
+app.use(express.static("public"));
+app.get("/students",(req,res)=>{
+  res.json([
        {id:1,name: "รัชกาล"}
        ])       
 })
@@ -13,8 +13,3 @@ app.gpt("/studen",(req,res)=>{
 app.listen(3000,()=>{
   console.log("server started");
   })
-
-
-
-
-
